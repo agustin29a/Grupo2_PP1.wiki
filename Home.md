@@ -2,5 +2,5 @@
 
 # INDICE
 * DESCRIPCIÓN DE LAS CARPETAS DEL REPOSITORIO.
-* [https://github.com/agustin29a/Grupo2_PP1/wiki/LIBRERIAS](LIBRERÍAS UTILIZADAS)
+* [LIBRERÍAS UTILIZADAS](https://github.com/agustin29a/Grupo2_PP1/wiki/LIBRERIAS)
 * LINKS ÚTILES.
