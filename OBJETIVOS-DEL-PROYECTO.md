@@ -18,3 +18,5 @@ clínicos y de salud históricos.
 * Evaluar el rendimiento de los modelos utilizando métricas como precisión, recall y el área bajo la curva ROC.
 * Implementar el modelo seleccionado en un entorno de producción, listo para su uso en consultas de pacientes.
 * Documentar todo el proceso y proporcionar recomendaciones para su implementación en la práctica clínica.
+
+# [HOME](https://github.com/agustin29a/Grupo2_PP1/wiki)
